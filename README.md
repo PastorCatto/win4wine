@@ -1,3 +1,12 @@
+> [!WARNING]
+> **Historical branch. Please do not copy or reuse this code.**
+>
+> This was my first attempt at Aero Glass ([win4wine/win4wine#128](https://github.com/win4wine/win4wine/pull/128), closed).
+> Parts of its dwmapi code came from disassembling a Microsoft DLL, or cannot be traced to a public source, which the project does not allow.
+>
+> I have switched to a clean-room method: the Wine code is to be rewritten from public sources and black-box probes, by sessions that have not seen this code or any disassembly.
+> This branch is kept only for history until the clean-room version reaches parity.
+
 <p align="center">
   <img src="docs/images/screenshot.png" alt="win4wine: Debian 13 の上で動く Windows XP のシェルと、Linux と Windows のアプリ" width="800" />
 </p>
